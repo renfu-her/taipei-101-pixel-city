@@ -19,6 +19,16 @@ Companion games:
 (first-person shooter). Each game lives in its own repo and they link to
 each other.
 
+## Demo screenshots
+
+![Main menu](screenshots/demo-menu.jpg)
+
+![Gameplay](screenshots/demo-gameplay.jpg)
+
+Browser screenshots of the hosted game: main menu, then gameplay at the
+Taipei 101 observatory entrance with the golden route to the bubble-tea
+shop, minimap, route-planning panel and condition HUD 50/50.
+
 ## Concept art
 
 ![Concept art](screenshots/concept.webp)

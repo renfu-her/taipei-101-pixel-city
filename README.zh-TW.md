@@ -17,6 +17,15 @@ GTA 的商標或素材。
 [Taiwan Night Market FPS](https://github.com/renfu-her/taiwan-night-market-fps)
 （第一人稱射擊版）。每個遊戲各自一個 repo，互相連結。
 
+## DEMO 畫面
+
+![主選單](screenshots/demo-menu.jpg)
+
+![遊玩畫面](screenshots/demo-gameplay.jpg)
+
+瀏覽器截圖：主選單，以及在臺北 101 觀景台入口出發的遊玩畫面，金色
+路線通往珍珠奶茶店，左下小地圖、右側路線規劃面板、車況 HUD 50/50。
+
 ## 概念圖
 
 ![概念圖](screenshots/concept.webp)
